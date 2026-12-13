@@ -5,7 +5,7 @@
 [![reward](https://make.fun/badge/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b/skwanz001/makefun-being-human-1213/reward.svg)](https://make.fun/c/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b)
 
 A one-line product review of being human for the make.fun bounty
-[Funniest One-Line Review of Being Human Wins](https://make.fun/c/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b).
+[Funniest One-Line Review of Being Human Wins](https://make.fun/bounty/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b).
 
 `main.py` (Python standard library only) writes the single-sentence,
 19-word review to `/output/entry.txt`, after asserting the brief's
